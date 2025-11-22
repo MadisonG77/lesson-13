@@ -1,0 +1,17 @@
+
+.quoteBox {
+background-color: lightpink;
+padding: 18px;
+margin: 18px auto;
+border-radius: 13px;
+}
+
+.quoteText{
+font-size: 5rem;
+color: darkblue;
+}
+
+.quoteAuthor{
+font-size: 3rem;
+color:black;
+}
